@@ -1,3 +1,5 @@
+![](https://i.imgur.com/JTstEQq.png)
+
 # **Database Schema**
 
 ## `Users`
