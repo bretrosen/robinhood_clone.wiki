@@ -37,10 +37,9 @@
 
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
+| id            | integer   | not null, primary key, foreign key |
 | name       | string (50)   | not null              |
 | symbol        | string (10) | not null            |
-| stockHistoryId  | integer | not null, foreign key      |
 | description   | string    |
 | marketCap     | float     | not null              |
 | peRatio       | float     | not null              |
