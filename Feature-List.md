@@ -1,6 +1,6 @@
 # MVP List
 
-FauxRobinhood (or more clever clone site name) is a website for users to simulate investing in the stock market by buying and selling stocks. FINANCIAL DISCLOSURE NOT FINANCIAL ADVICE BLAH BLAH.
+Foxtrot (or more clever clone site name) is a website for users to simulate investing in the stock market by buying and selling stocks. FINANCIAL DISCLOSURE NOT FINANCIAL ADVICE BLAH BLAH.
 
 ## 1. New account creation, login, logout, & demo user login
 
